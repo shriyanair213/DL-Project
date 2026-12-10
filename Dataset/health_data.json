@@ -1,0 +1,19 @@
+
+{
+    "logs": [
+        {
+            "date": "2026-12-10 08:30",
+            "water_liters": 2.0,
+            "calories_in": 1800,
+            "workout": "Walking",
+            "duration_mins": 30
+        },
+        {
+            "date": "2026-12-11 09:00",
+            "water_liters": 2.5,
+            "calories_in": 2000,
+            "workout": "Yoga",
+            "duration_mins": 45
+        }
+    ]
+}
